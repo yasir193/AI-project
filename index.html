@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="موقع تعليمي عن التسلسل الهيكلي لتقنيات الذكاء الاصطناعي AI وML وDL وGenAI ودور المبرمج في تصنيف البريد المزعج.">
+  <meta name="theme-color" content="#13294b">
+  <title>التسلسل الهيكلي لتقنيات الذكاء الاصطناعي</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2313294b'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%23dcf28b' font-family='Arial'%3EAI%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <button class="skip-link" id="skip-link" type="button">انتقل إلى المحتوى</button>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/" aria-label="الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">AI</span>
+        <span>خريطة الذكاء الاصطناعي<small>المشروع الثالث · الدرس 1-2</small></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">فتح القائمة</span>
+      </button>
+      <nav id="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#/" data-nav="home">الرئيسية</a>
+        <a href="#/ai" data-nav="ai"><bdi>AI</bdi> والبرمجة التقليدية</a>
+        <a href="#/ml" data-nav="ml">تعلم الآلة <bdi>ML</bdi></a>
+        <a href="#/dl" data-nav="dl">التعلم العميق <bdi>DL</bdi></a>
+        <a href="#/comparison" data-nav="comparison">المقارنة</a>
+        <a href="#/genai" data-nav="genai">الذكاء التوليدي <bdi>GenAI</bdi></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- الرئيسية -->
+    <section class="page" data-page="home" data-title="الرئيسية">
+      <div class="container">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="dot"></span> الدرس 1-2 · كيف يعمل الذكاء الاصطناعي؟</p>
+            <h1>التسلسل الهيكلي<br>لتقنيات <em>الذكاء الاصطناعي</em></h1>
+            <p class="lead">رحلة تعليمية نكتشف فيها العلاقة بين <bdi>AI</bdi> و<bdi>ML</bdi> و<bdi>DL</bdi> و<bdi>GenAI</bdi>، وكيف يتغير دور المبرمج من كتابة القواعد إلى تدريب النماذج والتحقق من مخرجاتها.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="#/ai">ابدأ الرحلة <span aria-hidden="true">←</span></a>
+              <a class="btn btn-outline" href="#/comparison">قارن بين النهجين</a>
+            </div>
+            <div class="hero-meta">
+              <span><strong>4</strong> تقنيات مترابطة</span>
+              <span><strong>5</strong> صفحات للطلاب</span>
+              <span><strong>1</strong> مشكلة مشتركة: البريد المزعج</span>
+            </div>
+          </div>
+
+          <div class="hierarchy-card" aria-label="مخطط التسلسل الهيكلي">
+            <div class="hierarchy-top"><span>من المجال الأوسع إلى الأكثر تخصصًا</span><span class="en">AI MAP</span></div>
+            <div class="nest nest-ai">
+              <a class="nest-label" href="#/ai"><b>الذكاء الاصطناعي</b><span class="en">AI</span></a>
+              <span class="nest-desc">أنظمة تنفذ مهام تتطلب ذكاءً، بما فيها الأنظمة القائمة على القواعد.</span>
+              <div class="nest nest-ml">
+                <a class="nest-label" href="#/ml"><b>تعلم الآلة</b><span class="en">ML</span></a>
+                <span class="nest-desc">يتعلم الأنماط من البيانات.</span>
+                <div class="nest nest-dl">
+                  <a class="nest-label" href="#/dl"><b>التعلم العميق</b><span class="en">DL</span></a>
+                  <span class="nest-desc">شبكات عصبية متعددة الطبقات.</span>
+                  <div class="nest nest-gen">
+                    <a class="nest-label" href="#/genai"><b>الذكاء الاصطناعي التوليدي الحديث</b><span class="en">GenAI</span></a>
+                    <span class="nest-desc">ينشئ نصوصًا وصورًا وأكوادًا جديدة.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="note hierarchy-note">يوضح المخطط العلاقة الشائعة اليوم. يعتمد معظم <bdi>GenAI</bdi> الحديث على <bdi>DL</bdi>، مع وجود أساليب توليدية أخرى خارج التعلم العميق.</p>
+
+        <section class="question-banner">
+          <div class="question-icon" aria-hidden="true">؟</div>
+          <div>
+            <p class="eyebrow">سؤال البحث الرئيس</p>
+            <h2>إلى أي مدى يختلف دور المبرمج في كتابة القواعد صراحةً عن دوره في تدريب نموذج تعلم آلي؟</h2>
+            <p>نجيب عن هذا السؤال من خلال حل المشكلة نفسها: تصنيف رسائل البريد الإلكتروني إلى رسائل مزعجة <bdi>(Spam)</bdi> ورسائل عادية <bdi>(Not Spam)</bdi>.</p>
+          </div>
+        </section>
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">صفحات المشروع</p>
+            <h2>تعرّف على التقنيات خطوة بخطوة</h2>
+          </div>
+          <p>أعدّ كل طالب صفحة، وترتبط الصفحات معًا لتكوين هذا الموقع.</p>
+        </div>
+
+        <div class="topic-grid">
+          <a class="topic-card" href="#/ai">
+            <div class="topic-top"><span class="tag blue">AI</span><span class="student">طالب 1</span></div>
+            <h3>الذكاء الاصطناعي والبرمجة التقليدية</h3>
+            <p>كيف يكتب المبرمج قواعد صريحة لتصنيف البريد المزعج؟</p>
+            <span class="card-link">اقرأ الصفحة <span aria-hidden="true">←</span></span>
+          </a>
+          <a class="topic-card" href="#/ml">
+            <div class="topic-top"><span class="tag teal">ML</span><span class="student">طالب 2</span></div>
+            <h3>تعلم الآلة من البيانات</h3>
+            <p>التعلم بإشراف وبدون إشراف، ومراحل تدريب نموذج التصنيف.</p>
+            <span class="card-link">اقرأ الصفحة <span aria-hidden="true">←</span></span>
+          </a>
+          <a class="topic-card" href="#/dl">
+            <div class="topic-top"><span class="tag purple">DL</span><span class="student">طالب 3</span></div>
+            <h3>التعلم العميق والشبكات العصبية</h3>
+            <p>كيف تعمل طبقات الشبكة العصبية، وما دور المبرمج في بنائها؟</p>
+            <span class="card-link">اقرأ الصفحة <span aria-hidden="true">←</span></span>
+          </a>
+          <a class="topic-card" href="#/comparison">
+            <div class="topic-top"><span class="tag orange">مقارنة</span><span class="student">طالب 4</span></div>
+            <h3>مقارنة دور المبرمج</h3>
+            <p>الجهد والبيانات والدقة وقابلية التفسير، مع استطلاع رأي اختياري.</p>
+            <span class="card-link">اقرأ الصفحة <span aria-hidden="true">←</span></span>
+          </a>
+          <a class="topic-card" href="#/genai">
+            <div class="topic-top"><span class="tag lime">GenAI</span><span class="student">طالب 5</span></div>
+            <h3>الذكاء الاصطناعي التوليدي</h3>
+            <p>تغيّر دور المبرمج، ومشكلة الهلوسة، وطرق التحقق من المخرجات.</p>
+            <span class="card-link">اقرأ الصفحة <span aria-hidden="true">←</span></span>
+          </a>
+        </div>
+
+        <div class="two-col home-bottom">
+          <section class="panel">
+            <p class="eyebrow">أهداف التعلم</p>
+            <h2>ماذا سنتعلم؟</h2>
+            <ul class="check-list">
+              <li>التمييز بين <bdi>AI</bdi> و<bdi>ML</bdi> و<bdi>DL</bdi> و<bdi>GenAI</bdi>.</li>
+              <li>شرح آلية عمل الشبكات العصبية <bdi>(Neural Networks)</bdi>.</li>
+              <li>تقييم خطر الهلوسة <bdi>(Hallucination)</bdi> وتطوير مهارات التحقق من صحة المخرجات.</li>
+            </ul>
+          </section>
+          <section class="panel">
+            <p class="eyebrow">مسار البحث</p>
+            <h2>الأسئلة الفرعية</h2>
+            <ol class="question-list">
+              <li><a href="#/ai">كيف يحل المبرمج مشكلة تصنيف البريد المزعج بالبرمجة التقليدية، وما مهامه؟</a></li>
+              <li><a href="#/ml">ما دور المبرمج في تدريب نموذج تعلم آلي بإشراف، وكيف تؤثر جودة البيانات في دقة التصنيف؟</a></li>
+              <li><a href="#/comparison">ما الفرق بين النهجين من حيث المهام الرئيسة ونوع المدخلات؟</a></li>
+              <li><a href="#/genai">إلى أي مدى يتغير دور المبرمج مع <bdi>GenAI</bdi>، وكيف يتحقق من صحة المخرجات؟</a></li>
+            </ol>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- طالب 1 -->
+    <section class="page" data-page="ai" data-title="الذكاء الاصطناعي والبرمجة التقليدية" hidden>
+      <div class="container">
+        <div class="page-hero">
+          <div class="breadcrumb"><a href="#/">الرئيسية</a><span>/</span><span>طالب 1</span></div>
+          <span class="tag blue">AI · Artificial Intelligence</span>
+          <h1>الذكاء الاصطناعي والبرمجة التقليدية</h1>
+          <p>يحدد المبرمج بنفسه القواعد التي يتبعها الحاسوب، ثم يكتبها في صورة تعليمات واضحة.</p>
+        </div>
+
+        <div class="two-col">
+          <section class="panel">
+            <h2>ما الذكاء الاصطناعي <bdi>(AI)</bdi>؟</h2>
+            <p>الذكاء الاصطناعي هو مجال من علوم الحاسوب يهدف إلى بناء أنظمة تؤدي مهام تحتاج عادةً إلى ذكاء بشري، مثل فهم اللغة، والتعرف على الصور، واتخاذ القرارات، وحل المشكلات.</p>
+            <p>يمكن بناء بعض أنظمة الذكاء الاصطناعي باستخدام قواعد يكتبها الإنسان، بينما تتعلم أنظمة أخرى من البيانات باستخدام تعلم الآلة <bdi>(ML)</bdi>.</p>
+          </section>
+          <section class="panel tinted">
+            <h2>تصنيف البريد المزعج بقواعد صريحة</h2>
+            <p>في البرمجة التقليدية <bdi>(Traditional Programming)</bdi>، يدرس المبرمج أمثلة من الرسائل المزعجة، ويستخرج العلامات المتكررة، ثم يحولها إلى شروط مثل <bdi>If / Else</bdi>.</p>
+            <p>إذا احتوت الرسالة على عبارة «لقد ربحت جائزة» أو «أرسل كلمة المرور»، يصنفها البرنامج رسالةً مزعجة. وإذا لم تتحقق أي قاعدة، يضعها في البريد العادي.</p>
+          </section>
+        </div>
+
+        <section class="content-section">
+          <div class="section-heading">
+            <div><p class="eyebrow">مخطط العمل</p><h2>خطوات البرمجة التقليدية ومهام المبرمج</h2></div>
+            <span class="formula"><bdi>Rules + Data → Output</bdi></span>
+          </div>
+          <ol class="flow">
+            <li><span class="step-num">1</span><h3>تحديد المشكلة</h3><p>يحدد المبرمج الهدف: تصنيف كل رسالة إلى <bdi>Spam</bdi> أو <bdi>Not Spam</bdi>.</p></li>
+            <li><span class="step-num">2</span><h3>تحليل الرسائل</h3><p>يراجع المبرمج أمثلة من الرسائل ويحدد الكلمات والعلامات المشبوهة.</p></li>
+            <li><span class="step-num">3</span><h3>كتابة القواعد</h3><p>يكتب المبرمج الشروط الصريحة ويحدد ترتيب تطبيقها.</p></li>
+            <li><span class="step-num">4</span><h3>تصنيف رسالة جديدة</h3><p>يطبق البرنامج القواعد المكتوبة على الرسالة ويصدر القرار.</p></li>
+            <li><span class="step-num">5</span><h3>الاختبار والصيانة</h3><p>يختبر المبرمج النتائج ويعدّل القواعد يدويًا عند ظهور أخطاء.</p></li>
+          </ol>
+        </section>
+
+        <div class="two-col">
+          <section class="panel">
+            <h2>مثال على القواعد</h2>
+            <pre class="code" dir="ltr" aria-label="مثال برمجي"><code>IF email contains "لقد ربحت جائزة"
+   OR email contains "أرسل كلمة المرور"
+   OR email contains "مجاناً"
+THEN
+   classify as Spam
+ELSE
+   classify as Not Spam</code></pre>
+            <p class="small muted">هذا مثال توضيحي مبسط. قد تجمع أنظمة البريد الحقيقية بين قواعد ثابتة ونماذج تعلم آلي.</p>
+          </section>
+          <section class="panel">
+            <h2>مهام المبرمج</h2>
+            <ul class="check-list">
+              <li>فهم المشكلة وتحديد معايير الرسائل المزعجة.</li>
+              <li>تحليل الرسائل واستخلاص القواعد بنفسه.</li>
+              <li>كتابة البرنامج واختبار الحالات المختلفة.</li>
+              <li>إضافة قواعد جديدة وتعديل القديمة عندما تتغير أساليب الرسائل المزعجة.</li>
+            </ul>
+          </section>
+        </div>
+
+        <section class="panel interactive content-section">
+          <div class="interactive-heading">
+            <div><p class="eyebrow">جرّب بنفسك</p><h2>مصنّف بريد يعتمد على القواعد</h2></div>
+            <span class="tag blue">Rule-based</span>
+          </div>
+          <p>اكتب رسالة أو اختر مثالًا لترى القاعدة التي أدت إلى التصنيف.</p>
+          <div class="preset-row">
+            <button type="button" class="chip" data-rule-example="مبروك! لقد ربحت جائزة، اضغط هنا للحصول على هدية مجاناً.">مثال: رسالة مزعجة</button>
+            <button type="button" class="chip" data-rule-example="مرحبًا، سنراجع مشروع الذكاء الاصطناعي غدًا في الفصل.">مثال: رسالة عادية</button>
+            <button type="button" class="chip" data-rule-example="احصل على المال الآن بتحويل بسيط، العرض ينتهي اليوم.">مثال: رسالة تفلت من القواعد</button>
+          </div>
+          <form id="rule-form">
+            <label for="rule-email">نص الرسالة</label>
+            <textarea id="rule-email" rows="3" placeholder="اكتب رسالة البريد الإلكتروني هنا..." required></textarea>
+            <div class="form-actions"><button class="btn btn-primary" type="submit">صنّف الرسالة</button><button class="btn btn-ghost" type="reset">مسح</button></div>
+          </form>
+          <div id="rule-result" class="result" role="status" aria-live="polite" hidden></div>
+        </section>
+
+        <div class="two-col">
+          <section class="panel">
+            <h2>متى يناسب هذا النهج؟</h2>
+            <p>يناسب المشكلات الواضحة والمحدودة، مثل حظر رسائل مرسل محدد. قراراته سهلة التفسير، ويعمل دون الحاجة إلى جمع بيانات لتدريب نموذج.</p>
+          </section>
+          <section class="panel">
+            <h2>ما حدوده؟</h2>
+            <p>يصعب كتابة قاعدة لكل حالة. قد يغيّر المرسل الكلمات ليتجاوز القواعد، وقد تُصنّف رسالة عادية خطأً لأنها تحتوي على كلمة محظورة. ومع زيادة القواعد تصبح صيانتها أكثر تعقيدًا.</p>
+          </section>
+        </div>
+        <div class="sources"><h3>المصدر</h3><a href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank" rel="noopener noreferrer">IBM — What is artificial intelligence (AI)? ↗</a></div>
+      </div>
+    </section>
+
+    <!-- طالب 2 -->
+    <section class="page" data-page="ml" data-title="تعلم الآلة" hidden>
+      <div class="container">
+        <div class="page-hero">
+          <div class="breadcrumb"><a href="#/">الرئيسية</a><span>/</span><span>طالب 2</span></div>
+          <span class="tag teal">ML · Machine Learning</span>
+          <h1>تعلم الآلة: التعلم من البيانات</h1>
+          <p>يجهّز المبرمج البيانات ويختار خوارزمية التعلم، ثم يتعلم النموذج الأنماط التي تساعده على تصنيف الرسائل الجديدة.</p>
+        </div>
+
+        <section class="panel">
+          <h2>ما تعلم الآلة <bdi>(ML)</bdi>؟</h2>
+          <p>تعلم الآلة فرع من الذكاء الاصطناعي <bdi>(AI)</bdi>. تتعلم نماذجه أنماطًا من البيانات، وتستخدم هذه الأنماط للتنبؤ أو اتخاذ قرار عند استقبال بيانات جديدة. في تصنيف البريد، يتعلم النموذج العلاقة بين كلمات الرسائل وتصنيفها.</p>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading"><div><p class="eyebrow">أنواع التعلم</p><h2>التعلم بإشراف وبدون إشراف</h2></div></div>
+          <div class="two-col no-margin">
+            <article class="panel learning-card">
+              <span class="tag teal">Supervised Learning</span>
+              <h3>التعلم بإشراف</h3>
+              <p>يتدرب النموذج على بيانات مرفقة بالإجابة الصحيحة، وتسمى بيانات مُعنونة <bdi>(Labeled Data)</bdi>.</p>
+              <div class="mini-example"><span>«لقد ربحت جائزة»</span><b class="badge-spam">Spam</b></div>
+              <div class="mini-example"><span>«موعد الاجتماع غدًا»</span><b class="badge-ok">Not Spam</b></div>
+              <p class="small muted">نستخدم هذا النوع لتصنيف البريد المزعج، لأننا نعرف التصنيف المطلوب مسبقًا.</p>
+            </article>
+            <article class="panel learning-card">
+              <span class="tag purple">Unsupervised Learning</span>
+              <h3>التعلم بدون إشراف</h3>
+              <p>يبحث النموذج عن أنماط أو مجموعات في بيانات لا تحمل تصنيفات مسبقة <bdi>(Unlabeled Data)</bdi>.</p>
+              <div class="cluster-row"><span>مجموعة رسائل العروض</span><span>مجموعة رسائل الدراسة</span><span>مجموعة رسائل الفواتير</span></div>
+              <p class="small muted">يمكن استخدامه لتجميع رسائل البريد المتشابهة، ثم يفسر المبرمج معنى كل مجموعة.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading">
+            <div><p class="eyebrow">مخطط العمل</p><h2>خطوات تدريب نموذج تعلم آلي ومهام المبرمج</h2></div>
+            <span class="formula"><bdi>Data + Labels → Model</bdi></span>
+          </div>
+          <ol class="flow flow-ml">
+            <li><span class="step-num">1</span><h3>تحديد المشكلة</h3><p>يحدد المبرمج الهدف: تصنيف كل رسالة إلى <bdi>Spam</bdi> أو <bdi>Not Spam</bdi>.</p></li>
+            <li><span class="step-num">2</span><h3>جمع البيانات</h3><p>يجمع رسائل متنوعة مع حماية خصوصية المستخدمين، ويحذف التكرارات.</p></li>
+            <li><span class="step-num">3</span><h3>تسمية البيانات</h3><p>يضع لكل رسالة تصنيفًا صحيحًا، ويراجع التصنيفات غير المؤكدة.</p></li>
+            <li><span class="step-num">4</span><h3>تدريب النموذج</h3><p>يحوّل النصوص إلى تمثيل رقمي، ويختار الخوارزمية ويدرب النموذج.</p></li>
+            <li><span class="step-num">5</span><h3>الاختبار والتحسين</h3><p>يختبر النموذج على رسائل جديدة، ويحلل الأخطاء ويحسّن البيانات أو النموذج.</p></li>
+          </ol>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading"><div><p class="eyebrow">مهام المبرمج بالتفصيل</p><h2>من جمع البيانات إلى اختبار النموذج</h2></div></div>
+          <div class="four-grid">
+            <article class="panel"><span class="number">01</span><h3>جمع البيانات</h3><p>يجمع المبرمج رسائل من مصادر مسموح بها، وتمثل لغات وأنواعًا مختلفة من البريد. ثم ينظف البيانات ويحذف المعلومات الشخصية غير اللازمة.</p></article>
+            <article class="panel"><span class="number">02</span><h3>تسمية البيانات</h3><p>يحدد المبرمج أو فريق المراجعة تصنيف كل رسالة: <bdi>Spam</bdi> أو <bdi>Not Spam</bdi>. ويضع معايير واضحة للتسمية ويراجع الرسائل المختلف عليها.</p></article>
+            <article class="panel"><span class="number">03</span><h3>التدريب</h3><p>يفصل بيانات التدريب عن بيانات الاختبار. يحوّل النص إلى أرقام، مثل عدد مرات ظهور الكلمات، ويختار خوارزمية مثل <bdi>Naive Bayes</bdi> لتتعلم الأنماط.</p></article>
+            <article class="panel"><span class="number">04</span><h3>الاختبار</h3><p>يستخدم رسائل لم يرها النموذج أثناء التدريب، ويقارن توقعاته بالتصنيفات الصحيحة. يهتم خصوصًا بالرسائل العادية التي صُنفت خطأً على أنها مزعجة.</p></article>
+          </div>
+          <div class="callout"><strong>استخدام النموذج:</strong> بعد نجاح الاختبار، يستقبل النموذج المدرّب رسالة جديدة ويتوقع تصنيفها. ويتابع المبرمج أداءه ويعيد تدريبه عند الحاجة.</div>
+        </section>
+
+        <section class="panel interactive content-section">
+          <div class="interactive-heading">
+            <div><p class="eyebrow">جودة البيانات</p><h2>كيف تؤثر جودة البيانات في دقة التصنيف؟</h2></div>
+          </div>
+          <p>يتعلم النموذج من الأمثلة التي نقدمها له. البيانات الصحيحة والمتنوعة والمتوازنة تساعده على التعميم على رسائل جديدة. اختر حالة لمعرفة أثرها:</p>
+          <div class="preset-row" role="group" aria-label="حالات جودة البيانات">
+            <button type="button" class="chip active" data-quality="good" aria-pressed="true">بيانات جيدة</button>
+            <button type="button" class="chip" data-quality="wrong" aria-pressed="false">تسميات خاطئة</button>
+            <button type="button" class="chip" data-quality="missing" aria-pressed="false">بيانات ناقصة أو مكررة</button>
+            <button type="button" class="chip" data-quality="biased" aria-pressed="false">بيانات غير متنوعة</button>
+          </div>
+          <div id="quality-result" aria-live="polite">
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th scope="col">مثال على رسالة</th><th scope="col">التسمية المعطاة للنموذج</th><th scope="col">ملاحظة</th></tr></thead>
+                <tbody id="quality-body">
+                  <tr><td>لقد ربحت جائزة مالية</td><td><bdi>Spam</bdi></td><td>تسمية صحيحة</td></tr>
+                  <tr><td>موعد تسليم الواجب غدًا</td><td><bdi>Not Spam</bdi></td><td>تسمية صحيحة</td></tr>
+                  <tr><td>أرسل كلمة المرور لتأكيد حسابك</td><td><bdi>Spam</bdi></td><td>تسمية صحيحة</td></tr>
+                  <tr><td>ملخص اجتماع الفريق</td><td><bdi>Not Spam</bdi></td><td>تسمية صحيحة</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p id="quality-description" class="quality-description">البيانات الصحيحة والمتوازنة تمكّن النموذج من تعلم أنماط مفيدة، مما يرفع غالبًا دقة التصنيف على الرسائل الجديدة.</p>
+          </div>
+          <p class="small muted">أمثلة تعليمية مبسطة لتوضيح الفكرة.</p>
+        </section>
+
+        <section class="panel">
+          <h2>كيف نقيس أداء النموذج؟</h2>
+          <p>الدقة <bdi>(Accuracy)</bdi> هي نسبة الرسائل التي صُنفت تصنيفًا صحيحًا إلى إجمالي رسائل الاختبار. فإذا صنف النموذج 90 رسالة من أصل 100 تصنيفًا صحيحًا، تكون دقته 90%.</p>
+          <p>إذا كانت معظم رسائل الاختبار عادية، فقد تبدو الدقة مرتفعة حتى لو فشل النموذج في اكتشاف الرسائل المزعجة. لذلك يراجع المبرمج أيضًا أنواع الأخطاء، ونسبة الرسائل المزعجة التي اكتشفها النموذج <bdi>(Recall)</bdi>، ونسبة التصنيفات المزعجة الصحيحة بين الرسائل التي اعتبرها مزعجة <bdi>(Precision)</bdi>.</p>
+        </section>
+        <div class="sources"><h3>المصادر</h3>
+          <a href="https://developers.google.com/machine-learning/crash-course" target="_blank" rel="noopener noreferrer">Google — Machine Learning Crash Course ↗</a>
+          <a href="https://www.ibm.com/think/topics/machine-learning" target="_blank" rel="noopener noreferrer">IBM — What is machine learning? ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- طالب 3 -->
+    <section class="page" data-page="dl" data-title="التعلم العميق والشبكات العصبية" hidden>
+      <div class="container">
+        <div class="page-hero">
+          <div class="breadcrumb"><a href="#/">الرئيسية</a><span>/</span><span>طالب 3</span></div>
+          <span class="tag purple">DL · Deep Learning</span>
+          <h1>التعلم العميق والشبكات العصبية</h1>
+          <p>يتعلم النموذج تمثيلات متدرجة للبيانات باستخدام شبكات عصبية اصطناعية تتكون من عدة طبقات.</p>
+        </div>
+
+        <section class="panel">
+          <h2>ما التعلم العميق <bdi>(DL)</bdi>؟</h2>
+          <p>التعلم العميق فرع من تعلم الآلة <bdi>(ML)</bdi> يعتمد على الشبكات العصبية الاصطناعية <bdi>(Artificial Neural Networks)</bdi> متعددة الطبقات. تستطيع هذه الشبكات تعلم خصائص معقدة من النصوص والصور والأصوات، مثل العلاقة بين كلمات الرسالة وسياقها.</p>
+        </section>
+
+        <section class="panel content-section network-panel">
+          <div class="interactive-heading">
+            <div><p class="eyebrow">شكل توضيحي</p><h2>طبقات شبكة عصبية لتصنيف البريد</h2></div>
+            <span class="tag purple">Neural Network</span>
+          </div>
+          <p>اختر إحدى الطبقات لمعرفة وظيفتها.</p>
+          <div class="network-scroll">
+            <svg id="network" viewBox="0 0 900 390" role="img" aria-labelledby="network-title network-desc" direction="ltr">
+              <title id="network-title">طبقات الشبكة العصبية</title>
+              <desc id="network-desc">تنتقل البيانات من طبقة الإدخال على اليمين إلى طبقتين مخفيتين ثم إلى طبقة الإخراج على اليسار.</desc>
+              <g id="network-lines"></g>
+              <g class="network-layer" data-layer="input">
+                <text x="790" y="30" text-anchor="middle">طبقة الإدخال</text>
+                <text class="svg-en" x="790" y="52" text-anchor="middle">Input Layer</text>
+                <circle cx="790" cy="120" r="25"/><circle cx="790" cy="205" r="25"/><circle cx="790" cy="290" r="25"/>
+                <text class="node-text" x="790" y="126" text-anchor="middle">x₁</text>
+                <text class="node-text" x="790" y="211" text-anchor="middle">x₂</text>
+                <text class="node-text" x="790" y="296" text-anchor="middle">x₃</text>
+              </g>
+              <g class="network-layer" data-layer="hidden">
+                <text x="565" y="30" text-anchor="middle">طبقة مخفية 1</text>
+                <text class="svg-en" x="565" y="52" text-anchor="middle">Hidden Layer 1</text>
+                <circle cx="565" cy="100" r="23"/><circle cx="565" cy="170" r="23"/><circle cx="565" cy="240" r="23"/><circle cx="565" cy="310" r="23"/>
+              </g>
+              <g class="network-layer" data-layer="hidden">
+                <text x="340" y="30" text-anchor="middle">طبقة مخفية 2</text>
+                <text class="svg-en" x="340" y="52" text-anchor="middle">Hidden Layer 2</text>
+                <circle cx="340" cy="100" r="23"/><circle cx="340" cy="170" r="23"/><circle cx="340" cy="240" r="23"/><circle cx="340" cy="310" r="23"/>
+              </g>
+              <g class="network-layer" data-layer="output">
+                <text x="115" y="30" text-anchor="middle">طبقة الإخراج</text>
+                <text class="svg-en" x="115" y="52" text-anchor="middle">Output Layer</text>
+                <circle cx="115" cy="155" r="30"/><circle cx="115" cy="255" r="30"/>
+                <text class="output-label" x="115" y="207" text-anchor="middle">Spam</text>
+                <text class="output-label" x="115" y="307" text-anchor="middle">Not Spam</text>
+              </g>
+              <text class="direction-label" x="450" y="370" text-anchor="middle">اتجاه انتقال البيانات: من اليمين إلى اليسار  ←</text>
+            </svg>
+          </div>
+          <p class="small muted mobile-hint">اسحب الشكل أفقيًا لعرض جميع الطبقات.</p>
+          <div class="preset-row layer-controls" role="group" aria-label="اختيار طبقة الشبكة">
+            <button type="button" class="chip active" data-layer-button="input" aria-pressed="true">طبقة الإدخال <bdi>Input</bdi></button>
+            <button type="button" class="chip" data-layer-button="hidden" aria-pressed="false">الطبقات المخفية <bdi>Hidden</bdi></button>
+            <button type="button" class="chip" data-layer-button="output" aria-pressed="false">طبقة الإخراج <bdi>Output</bdi></button>
+          </div>
+          <div class="result" id="layer-result" aria-live="polite">تستقبل طبقة الإدخال تمثيلًا رقميًا للرسالة، مثل عدد مرات ظهور كلمات معينة وعدد الروابط فيها.</div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading"><div><p class="eyebrow">آلية العمل</p><h2>كيف تتعلم الشبكة العصبية؟</h2></div></div>
+          <ol class="flow flow-four flow-dl">
+            <li><span class="step-num">1</span><h3>حساب المدخلات</h3><p>تستقبل كل خلية أرقامًا، وتضربها في أوزان <bdi>(Weights)</bdi>، ثم تجمعها وتضيف قيمة انحياز <bdi>(Bias)</bdi>.</p></li>
+            <li><span class="step-num">2</span><h3>تطبيق دالة التنشيط</h3><p>تحدد دالة التنشيط <bdi>(Activation Function)</bdi> مخرج الخلية، وتسمح للشبكة بتعلم علاقات غير خطية.</p></li>
+            <li><span class="step-num">3</span><h3>حساب الخطأ</h3><p>تقارن دالة الخسارة <bdi>(Loss Function)</bdi> توقع الشبكة بالتصنيف الصحيح.</p></li>
+            <li><span class="step-num">4</span><h3>تعديل الأوزان</h3><p>يساعد الانتشار العكسي <bdi>(Backpropagation)</bdi> على حساب كيفية تعديل الأوزان لتقليل الخطأ، وتتكرر العملية.</p></li>
+          </ol>
+        </section>
+
+        <div class="two-col">
+          <section class="panel">
+            <h2>حدود التشبيه بالدماغ البشري</h2>
+            <p>استُلهمت فكرة الشبكات العصبية بصورة مبسطة من اتصال الخلايا العصبية في الدماغ. والخلية الاصطناعية عملية حسابية، بينما الدماغ البشري أكثر تعقيدًا بكثير.</p>
+            <ul class="plain-list">
+              <li>الخلايا البيولوجية متنوعة وتتواصل بإشارات كهربائية وكيميائية معقدة.</li>
+              <li>يمكن للإنسان غالبًا التعلم من أمثلة قليلة، بينما تحتاج الشبكات العميقة عادةً إلى كميات كبيرة من البيانات.</li>
+              <li>تدريب الشبكات بالانتشار العكسي يختلف عن طرق التعلم في الدماغ.</li>
+              <li>قدرة الشبكة على تنفيذ مهمة محددة لا تعني أنها تمتلك وعيًا أو فهمًا بشريًا.</li>
+            </ul>
+          </section>
+          <section class="panel">
+            <h2>دور المبرمج في التصميم والتدريب</h2>
+            <ul class="check-list">
+              <li>جمع البيانات وتنظيفها وتقسيمها إلى تدريب وتحقق واختبار.</li>
+              <li>تصميم بنية الشبكة: عدد الطبقات، وعدد الخلايا، ودوال التنشيط.</li>
+              <li>اختيار دالة الخسارة وخوارزمية التحسين ومعدل التعلم <bdi>(Learning Rate)</bdi>.</li>
+              <li>تشغيل التدريب ومراقبة الأخطاء باستخدام موارد حوسبة مناسبة.</li>
+              <li>تقليل فرط التخصيص <bdi>(Overfitting)</bdi>، وهو أن يحفظ النموذج بيانات التدريب ويضعف أداؤه على البيانات الجديدة.</li>
+              <li>اختبار النموذج ومتابعة أدائه بعد استخدامه.</li>
+            </ul>
+          </section>
+        </div>
+        <div class="sources"><h3>المصادر</h3>
+          <a href="https://www.ibm.com/think/topics/deep-learning" target="_blank" rel="noopener noreferrer">IBM — What is deep learning? ↗</a>
+          <a href="https://www.ibm.com/think/topics/neural-networks" target="_blank" rel="noopener noreferrer">IBM — What is a neural network? ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- طالب 4 -->
+    <section class="page" data-page="comparison" data-title="مقارنة البرمجة التقليدية وتعلم الآلة" hidden>
+      <div class="container">
+        <div class="page-hero">
+          <div class="breadcrumb"><a href="#/">الرئيسية</a><span>/</span><span>طالب 4</span></div>
+          <span class="tag orange">Traditional Programming / ML</span>
+          <h1>مقارنة دور المبرمج في النهجين</h1>
+          <p>نقارن بين كتابة قواعد صريحة وتدريب نموذج تعلم آلي لحل المشكلة نفسها: تصنيف البريد المزعج.</p>
+        </div>
+
+        <div class="two-col">
+          <section class="compare-summary">
+            <span class="tag blue">البرمجة التقليدية</span>
+            <div class="equation"><span>قواعد</span><b>+</b><span>رسالة جديدة</span><b>←</b><span>تصنيف</span></div>
+            <p>يكتب المبرمج منطق القرار مباشرةً.</p>
+          </section>
+          <section class="compare-summary">
+            <span class="tag teal">ML</span>
+            <div class="equation"><span>بيانات مُعنونة</span><b>←</b><span>نموذج مدرّب</span><b>←</b><span>تصنيف</span></div>
+            <p>يعدّ المبرمج عملية التعلم، ويتعلم النموذج الأنماط من البيانات.</p>
+          </section>
+        </div>
+
+        <section class="panel content-section">
+          <h2>جدول المقارنة</h2>
+          <p class="small muted mobile-hint">اسحب الجدول أفقيًا لعرض جميع الأعمدة.</p>
+          <div class="table-wrap">
+            <table class="comparison-table">
+              <thead><tr><th scope="col">المعيار</th><th scope="col">البرمجة التقليدية</th><th scope="col">تعلم الآلة <bdi>(ML)</bdi></th></tr></thead>
+              <tbody>
+                <tr><th scope="row">المهام الرئيسة</th><td>تحليل المشكلة، وكتابة الشروط، واختبار البرنامج، وتعديل القواعد يدويًا.</td><td>جمع البيانات وتسميتها، واختيار الخوارزمية، وتدريب النموذج، واختباره ومراقبته.</td></tr>
+                <tr><th scope="row">نوع المدخلات</th><td>قواعد صريحة يكتبها المبرمج، تُطبّق على الرسائل.</td><td>بيانات تدريب، ومعها التصنيفات الصحيحة في التعلم بإشراف، ثم رسائل جديدة للتنبؤ.</td></tr>
+                <tr><th scope="row">الجهد</th><td>جهد قليل في البداية للقواعد البسيطة، ويزداد مع كثرة الحالات والاستثناءات.</td><td>جهد أكبر في جمع البيانات وإعدادها وتدريبها، ويمكن تحديث النموذج ببيانات إضافية.</td></tr>
+                <tr><th scope="row">البيانات</th><td>يحتاج إلى أمثلة لفهم المشكلة واختبار القواعد، دون اشتراط مجموعة بيانات للتدريب.</td><td>يعتمد بدرجة كبيرة على كمية البيانات وجودتها وتنوعها وصحة تسميتها.</td></tr>
+                <tr><th scope="row">الدقة</th><td>دقيق عندما تكون الحالات واضحة وتغطيها القواعد، ويخطئ أمام الأساليب الجديدة أو السياق المختلف.</td><td>يمكنه اكتشاف أنماط متنوعة وتحقيق دقة أعلى مع بيانات جيدة، وتتأثر دقته بجودة البيانات وتغيرها.</td></tr>
+                <tr><th scope="row">قابلية التفسير</th><td>مرتفعة غالبًا؛ يمكن تتبع الشرط الذي أدى إلى القرار.</td><td>تختلف حسب النموذج؛ بعض النماذج البسيطة سهلة التفسير، والشبكات العميقة أصعب تفسيرًا.</td></tr>
+                <tr><th scope="row">الصيانة</th><td>يضيف المبرمج القواعد أو يعدّلها عند ظهور نوع جديد من الرسائل.</td><td>يراقب المبرمج الأداء، ويضيف بيانات جديدة، ويعيد التدريب أو يضبط النموذج.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small muted">أُعدّ الجدول بالاستناد إلى المصادر الموثوقة أسفل الصفحة. وتعتمد أفضلية كل نهج على طبيعة المشكلة والبيانات المتاحة.</p>
+        </section>
+
+        <div class="callout content-section"><strong>الجمع بين النهجين:</strong> يمكن لمرشح البريد استخدام نموذج <bdi>ML</bdi> لاكتشاف الأنماط، مع قواعد صريحة مثل السماح دائمًا برسائل المدرسة أو حظر مرسل معروف بإرسال رسائل مزعجة.</div>
+
+        <section class="panel interactive" id="survey">
+          <div class="interactive-heading">
+            <div><p class="eyebrow">نشاط تكميلي اختياري</p><h2>استطلاع رأي: استخدام الطلاب لأدوات <bdi>GenAI</bdi></h2></div>
+            <span class="tag orange">اختياري</span>
+          </div>
+          <p>ثلاثة أسئلة قصيرة دون جمع الاسم أو أي بيانات شخصية. تُحفظ الإجابات في هذا المتصفح فقط، وتعرض النتائج آراء المشاركين على هذا الجهاز.</p>
+
+          <form id="survey-form">
+            <fieldset>
+              <legend>1. ما مدى استخدامك لأدوات <bdi>GenAI</bdi> في الدراسة؟</legend>
+              <div class="radio-options">
+                <label><input type="radio" name="usage" value="دائمًا" required><span>دائمًا</span></label>
+                <label><input type="radio" name="usage" value="أحيانًا"><span>أحيانًا</span></label>
+                <label><input type="radio" name="usage" value="لا أستخدمها"><span>لا أستخدمها</span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>2. ما أكثر استخدام تقوم به؟</legend>
+              <div class="radio-options">
+                <label><input type="radio" name="purpose" value="فهم الدروس" required><span>فهم الدروس</span></label>
+                <label><input type="radio" name="purpose" value="الكتابة والتلخيص"><span>الكتابة والتلخيص</span></label>
+                <label><input type="radio" name="purpose" value="كتابة الكود"><span>كتابة الكود</span></label>
+                <label><input type="radio" name="purpose" value="لا أستخدمها"><span>لا أستخدمها</span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>3. هل تتحقق من صحة المخرجات؟</legend>
+              <div class="radio-options">
+                <label><input type="radio" name="verify" value="دائمًا" required><span>دائمًا</span></label>
+                <label><input type="radio" name="verify" value="أحيانًا"><span>أحيانًا</span></label>
+                <label><input type="radio" name="verify" value="نادرًا"><span>نادرًا</span></label>
+                <label><input type="radio" name="verify" value="لا أستخدمها"><span>لا أستخدمها</span></label>
+              </div>
+            </fieldset>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">إرسال الإجابة</button>
+              <a class="btn btn-ghost" href="#/genai">تخطّي الاستطلاع</a>
+            </div>
+          </form>
+          <div id="survey-status" class="survey-status" role="status" aria-live="polite"></div>
+          <div id="survey-results" class="survey-results" hidden>
+            <div class="interactive-heading"><h3>نتائج هذا المتصفح</h3><span id="survey-count" class="tag teal"></span></div>
+            <div id="survey-bars"></div>
+            <button type="button" class="btn btn-ghost small-btn" id="clear-survey">مسح نتائج الاستطلاع</button>
+          </div>
+        </section>
+
+        <div class="sources"><h3>المصادر الموثوقة</h3>
+          <a href="https://developers.google.com/machine-learning/crash-course/framing/ml-terminology" target="_blank" rel="noopener noreferrer">Google — Framing: ML terminology ↗</a>
+          <a href="https://www.ibm.com/think/topics/machine-learning" target="_blank" rel="noopener noreferrer">IBM — What is machine learning? ↗</a>
+          <a href="https://www.ibm.com/think/topics/explainable-ai" target="_blank" rel="noopener noreferrer">IBM — What is explainable AI? ↗</a>
+          <a href="https://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html" target="_blank" rel="noopener noreferrer">scikit-learn — Working with text data ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- طالب 5 -->
+    <section class="page" data-page="genai" data-title="الذكاء الاصطناعي التوليدي" hidden>
+      <div class="container">
+        <div class="page-hero">
+          <div class="breadcrumb"><a href="#/">الرئيسية</a><span>/</span><span>طالب 5</span></div>
+          <span class="tag lime">GenAI · Generative AI</span>
+          <h1>دور المبرمج في عصر الذكاء الاصطناعي التوليدي</h1>
+          <p>تساعد الأدوات التوليدية المبرمج على إنتاج المحتوى والأكواد، ويظل مسؤولًا عن توجيهها ومراجعة نتائجها.</p>
+        </div>
+
+        <section class="panel">
+          <h2>ما الذكاء الاصطناعي التوليدي <bdi>(GenAI)</bdi>؟</h2>
+          <p>الذكاء الاصطناعي التوليدي ينشئ محتوى جديدًا، مثل النصوص والصور والصوت وأكواد البرمجة، استجابةً لطلب المستخدم <bdi>(Prompt)</bdi>. تتعلم النماذج التوليدية الحديثة، ومعظمها يعتمد على التعلم العميق <bdi>(DL)</bdi>، أنماط البيانات لتوليد مخرجات جديدة.</p>
+          <p>في مشكلة البريد المزعج، يمكن للمبرمج أن يطلب من أداة <bdi>GenAI</bdi> كتابة مسودة كود لتصنيف الرسائل، أو إنشاء رسائل تدريبية افتراضية، أو شرح نتائج النموذج.</p>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading"><div><p class="eyebrow">تقييم التغيير</p><h2>إلى أي مدى يتغير دور المبرمج؟</h2></div></div>
+          <p class="section-intro">يتغير دور المبرمج بدرجة كبيرة في طريقة تنفيذ بعض المهام؛ إذ تصبح كتابة المسودات وتجربة الحلول أسرع. وتبقى المهام الأساسية قائمة: تحديد المشكلة، واختيار الحل المناسب، وحماية البيانات، واختبار النظام، وتحمل مسؤولية القرار النهائي.</p>
+          <div class="three-grid">
+            <article class="panel"><span class="number">01</span><h3>توجيه الأداة</h3><p>يكتب طلبًا واضحًا يحدد الهدف والسياق والقيود، ويعدّل الطلب لتحسين النتيجة.</p></article>
+            <article class="panel"><span class="number">02</span><h3>المراجعة والاختبار</h3><p>يفحص الكود والمعلومات المولدة، ويختبرها على حالات مختلفة قبل استخدامها.</p></article>
+            <article class="panel"><span class="number">03</span><h3>الاستخدام المسؤول</h3><p>يحمي خصوصية المستخدمين، ويراجع التحيز وحقوق الاستخدام، ويتخذ القرار النهائي.</p></article>
+          </div>
+        </section>
+
+        <section class="panel hallucination content-section">
+          <span class="tag orange">Hallucination</span>
+          <h2>ما مشكلة الهلوسة؟</h2>
+          <p>الهلوسة هي أن ينتج النموذج معلومات غير صحيحة أو غير مدعومة بالمصادر، ويقدمها بلغة واثقة ومقنعة. تولّد النماذج اللغوية تسلسلات متوقعة من الكلمات، وقد تنتج ادعاءات لا تطابق الواقع.</p>
+          <div class="hallucination-example">
+            <div><span class="example-label">طلب المستخدم</span><p>اذكر دقة برنامج تصنيف البريد المزعج الذي كتبته.</p></div>
+            <div><span class="example-label warning-label">مخرج مولد توضيحي</span><p>«يحقق هذا البرنامج دقة 99.9% وفق دراسة منشورة»، دون تقديم بيانات اختبار أو مصدر صحيح.</p></div>
+          </div>
+          <p class="small muted">المثال السابق مكتوب لأغراض الشرح. لا يمكن اعتماد نسبة الدقة قبل اختبار البرنامج على بيانات فعلية.</p>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading"><div><p class="eyebrow">مهارات التحقق</p><h2>كيف يتحقق المبرمج من صحة المخرجات؟</h2></div></div>
+          <div class="four-grid">
+            <article class="panel"><span class="number">01</span><h3>مراجعة المصادر</h3><p>يقارن المعلومات بمصادر موثوقة وحديثة، ويتأكد من وجود المراجع المذكورة ومطابقتها للادعاء.</p></article>
+            <article class="panel"><span class="number">02</span><h3>فحص الكود</h3><p>يقرأ الكود ويفهمه، ويبحث عن أخطاء منطقية أو ثغرات أمنية أو مكتبات غير موجودة.</p></article>
+            <article class="panel"><span class="number">03</span><h3>تشغيل الاختبارات</h3><p>يجرب رسائل مزعجة وعادية وفارغة، ويقيس الأداء على بيانات اختبار مستقلة.</p></article>
+            <article class="panel"><span class="number">04</span><h3>المراجعة البشرية</h3><p>يصحح الأخطاء ويطلب مراجعة شخص مختص عند الحاجة، خاصةً في القرارات المهمة.</p></article>
+          </div>
+        </section>
+
+        <section class="panel interactive content-section">
+          <p class="eyebrow">قائمة تفاعلية</p>
+          <h2>قبل اعتماد أي مخرج من <bdi>GenAI</bdi></h2>
+          <div class="verification-list">
+            <label><input type="checkbox"> قارنت المعلومات بمصدر موثوق.</label>
+            <label><input type="checkbox"> راجعت الكود أو المحتوى وفهمت طريقة عمله.</label>
+            <label><input type="checkbox"> اختبرت النتيجة على أمثلة متنوعة وحالات غير متوقعة.</label>
+            <label><input type="checkbox"> تأكدت من حماية البيانات الشخصية وخلو المحتوى من التحيز قدر الإمكان.</label>
+          </div>
+          <div class="progress-track"><div id="verification-progress"></div></div>
+          <p id="verification-status" class="small muted" role="status" aria-live="polite">أكملت 0 من 4 خطوات.</p>
+        </section>
+
+        <section class="conclusion">
+          <p class="eyebrow">الخلاصة · الإجابة عن سؤال البحث الرئيس</p>
+          <h2>ينتقل دور المبرمج من كتابة كل قاعدة إلى إعداد التعلم وتقييم نتائجه</h2>
+          <p>يختلف الدوران بدرجة واضحة في طريقة الوصول إلى الحل. ففي البرمجة التقليدية يكتب المبرمج قواعد تصنيف البريد المزعج بنفسه، وتكون القرارات واضحة، لكن صيانة القواعد تصبح أصعب مع تنوع الرسائل. أما في تعلم الآلة، فيجمع المبرمج البيانات ويسميها، ويختار النموذج ويدربه ويختبره، وتعتمد جودة النتائج على جودة البيانات.</p>
+          <p>ومع <bdi>GenAI</bdi>، يستطيع المبرمج الاستعانة بأدوات تولد الأكواد والمحتوى، وتزداد أهمية مهارات التوجيه والتحقق. وفي جميع هذه الأساليب، يبقى المبرمج مسؤولًا عن فهم المشكلة، واختبار الحل، وضمان سلامة استخدامه.</p>
+          <a class="btn btn-lime" href="#/">العودة إلى الصفحة الرئيسية <span aria-hidden="true">←</span></a>
+        </section>
+
+        <div class="sources"><h3>المصادر</h3>
+          <a href="https://www.ibm.com/think/topics/generative-ai" target="_blank" rel="noopener noreferrer">IBM — What is generative AI? ↗</a>
+          <a href="https://www.ibm.com/think/topics/ai-hallucinations" target="_blank" rel="noopener noreferrer">IBM — What are AI hallucinations? ↗</a>
+          <a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence" target="_blank" rel="noopener noreferrer">NIST — Generative Artificial Intelligence Profile ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <nav class="page-pagination" id="pagination" aria-label="التنقل بين صفحات المشروع" hidden>
+        <a id="prev-page" class="pagination-link" href="#/"><small>الصفحة السابقة</small><strong></strong></a>
+        <a id="next-page" class="pagination-link next" href="#/"><small>الصفحة التالية</small><strong></strong></a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>التسلسل الهيكلي لتقنيات الذكاء الاصطناعي</strong><p>المشروع الثالث · الدرس 1-2: كيف يعمل الذكاء الاصطناعي؟</p></div>
+      <div class="footer-links" aria-label="روابط الصفحات">
+        <a href="#/ai">AI</a><a href="#/ml">ML</a><a href="#/dl">DL</a><a href="#/comparison">المقارنة</a><a href="#/genai">GenAI</a>
+      </div>
+    </div>
+  </footer>
+  <noscript><div class="container panel">يرجى تفعيل JavaScript للتنقل بين صفحات الموقع.</div></noscript>
+</body>
+</html>
